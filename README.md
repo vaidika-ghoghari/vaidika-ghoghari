@@ -63,27 +63,25 @@ A selection of projects showcasing my practical skills in Python, Data Analysis 
 
 ---
 
+
 ## 📈 GITHUB ANALYTICS
 
-
-<h2 align="center">📈 GITHUB ANALYTICS</h2>
-
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=vaidika-ghoghari&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=8A63D2&icon_color=8A63D2&text_color=444444"
-    width="49%"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaidika-ghoghari&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=8A63D2&text_color=444444"
-    width="49%"
-    alt="Most Used Languages"
-  />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vaidika-ghoghari&theme=default&hide_border=true&background=FFFFFF&ring=8A63D2&fire=8A63D2&currStreakLabel=8A63D2" width="80%" alt="GitHub Contribution Streak">
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api?username=vaidika-ghoghari&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=8A63D2&icon_color=8A63D2&text_color=444444&card_width=450" width="100%" alt="GitHub Statistics">
+    </td>
+    <td align="center" width="50%" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaidika-ghoghari&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=8A63D2&text_color=444444&card_width=450" width="100%" alt="Most Used Languages">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <br>
+      <img src="https://streak-stats.demolab.com?user=vaidika-ghoghari&theme=default&hide_border=true&background=FFFFFF&ring=8A63D2&fire=8A63D2&currStreakLabel=8A63D2" width="85%" alt="GitHub Contribution Streak">
+    </td>
+  </tr>
+</table>
 
 ---
 
