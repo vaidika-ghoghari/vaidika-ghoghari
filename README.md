@@ -1,6 +1,7 @@
-# Hi, I'm Vaidika Ghoghari 👋
 
-### Python Developer | Data Analytics Enthusiast | Exploring AI & Machine Learning
+<h1 align="center">Hi, I'm Vaidika Ghoghari 👋</h1>
+
+<h3 align="center">Python Developer | Data Analytics Enthusiast | Exploring AI & Machine Learning</h3>
 
 <p align="center">
   <img src="assets/profile-banner.png" width="100%" alt="Vaidika Ghoghari Profile Banner">
@@ -18,179 +19,234 @@
 
 ---
 
-## 👩‍💻 ABOUT ME
+<h2 align="center">👩‍💻 ABOUT ME</h2>
 
+<p align="justify">
 I'm a BCA graduate from SDJ International College, Vesu, with an interest in Python development, Data Analytics, and emerging technologies.
+</p>
 
-Currently pursuing professional training in **Data Science and Artificial Intelligence & Machine Learning at RED & WHITE Multimedia Education**.
+<p align="justify">
+Currently pursuing professional training in <strong>Data Science and Artificial Intelligence & Machine Learning at RED & WHITE Multimedia Education</strong>.
+</p>
 
+<p align="justify">
 I enjoy developing practical applications, exploring new technologies, and improving my programming and problem-solving skills through hands-on projects.
-
----
-
-## 🛠️ TECHNICAL SKILLS
-
-### Programming Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java&theme=light"/>
-</p>
-
-### Web Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php&theme=light"/>
-</p>
-
-### Database Management
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=light"/>
-</p>
-
-### Data Science & Analytics
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-8A63D2?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-8A63D2?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-8A63D2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-8A63D2?style=for-the-badge"/>
-</p>
-
-### Development Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light"/>
 </p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
 
-<table>
+<h2 align="center">🛠️ TECHNICAL SKILLS</h2>
+
+<table width="100%">
 <tr>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-### 📊 Air Quality Data Analysis
-
-<img src="assets/air-quality.png" width="100%" height="180" alt="Air Quality Analysis Project"/>
-
-**Python | Pandas | NumPy | Matplotlib**
-
-Air quality data analysis and visualization project.
+<h4>💻 Programming Languages</h4>
+<sub>Python · Java · SQL</sub>
 
 </td>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-### 🧮 NumPy Analyzer
-
-<img src="assets/numpy-analyzer.png" width="100%" height="180" alt="NumPy Analyzer Project"/>
-
-**Python | NumPy**
-
-Multidimensional array operations, indexing and calculations.
+<h4>🌐 Web Development</h4>
+<sub>HTML · CSS · JavaScript · Bootstrap · PHP</sub>
 
 </td>
 </tr>
+
 <tr>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-### 🐍 Utility Toolkit
-
-<img src="assets/utility-toolkit.png" width="100%" height="180" alt="Utility Toolkit Project"/>
-
-**Python | Modules | Packages**
-
-Modular application demonstrating mathematical, date-time, random, UUID and file operations.
+<h4>🗄️ Database Management</h4>
+<sub>MySQL · MongoDB · MySQL Workbench</sub>
 
 </td>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-### 👨‍💼 Employee Management System
+<h4>📊 Data Science & Analysis</h4>
+<sub>NumPy · Pandas · Matplotlib · Seaborn</sub>
 
-<img src="assets/employee-management.png" width="100%" height="180" alt="Employee Management Project"/>
+</td>
+</tr>
 
-**Python | OOP**
+<tr>
+<td width="50%" valign="top">
 
-Demonstrates classes, inheritance, encapsulation and employee data management.
+<h4>⚙️ Tools & Platforms</h4>
+<sub>Git · GitHub · VS Code · Python IDLE</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<h4>🧩 Core Concepts</h4>
+<sub>OOP · CRUD · Exception Handling</sub>
+
+</td>
+</tr>
+</table>
+---
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<p align="center">
+A selection of projects showcasing my practical skills in Python, Data Analysis and Software Development.
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📊 Air Quality Data Analysis</h3>
+
+<p align="center"><strong>Python | Pandas | NumPy | Matplotlib</strong></p>
+
+<p align="justify">
+Analyzed and visualized air quality data to explore pollutant measurements and identify meaningful patterns.
+</p>
+
+<p align="center">
+<a href="https://github.com/vaidika-ghoghari">View Project →</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🧮 NumPy Analyzer</h3>
+
+<p align="center"><strong>Python | NumPy</strong></p>
+
+<p align="justify">
+Explored multidimensional arrays, indexing, mathematical operations and numerical data analysis.
+</p>
+
+<p align="center">
+<a href="https://github.com/vaidika-ghoghari">View Project →</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🐍 Utility Toolkit</h3>
+
+<p align="center"><strong>Python | Modules | Packages</strong></p>
+
+<p align="justify">
+Developed a modular application featuring mathematical, date-time, random, UUID and file-handling utilities.
+</p>
+
+<p align="center">
+<a href="https://github.com/vaidika-ghoghari">View Project →</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">👨‍💼 Employee Management System</h3>
+
+<p align="center"><strong>Python | OOP</strong></p>
+
+<p align="justify">
+Implemented object-oriented programming concepts, including classes, inheritance, encapsulation and employee data management.
+</p>
+
+<p align="center">
+<a href="https://github.com/vaidika-ghoghari">View Project →</a>
+</p>
 
 </td>
 </tr>
 </table>
 
-### 🍽️ Restaurant Management System
+---
 
-**Python | OOP**
 
-A menu-driven application demonstrating basic restaurant management operations.
+<h2 align="center">📈 GITHUB ANALYTICS</h2>
 
-### 📚 Python Collection Manipulator
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="middle">
+<img src="https://github-stats-extended.vercel.app/api?username=vaidika-ghoghari&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=8A63D2&icon_color=8A63D2&text_color=444444" width="100%" alt="GitHub Statistics"/>
+</td>
+<td width="50%" align="center" valign="middle">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaidika-ghoghari&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=8A63D2&text_color=444444" width="100%" alt="Most Used Languages"/>
+</td>
+</tr>
+</table>
 
-**Python | Data Structures**
-
-Explores lists, tuples, sets, dictionaries and collection operations.
-
-<p align="center">
-  <a href="https://github.com/vaidika-ghoghari?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-8A63D2?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
 
 ---
 
-## 📈 GITHUB ANALYTICS
+<h2 align="center">🎓 EDUCATION & TRAINING</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vaidika-ghoghari&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=8A63D2&icon_color=8A63D2&text_color=444444" width="49%" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaidika-ghoghari&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=8A63D2&text_color=444444" width="49%" alt="Most Used Languages"/>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🎓 Education</h3>
+
+<p align="justify">
+<strong>Bachelor of Computer Applications (BCA)</strong><br/>
+2023–2026
 </p>
 
----
-
-## 🔥 GITHUB CONTRIBUTION STREAK
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vaidika-ghoghari&theme=default&hide_border=true&background=FFFFFF&ring=8A63D2&fire=8A63D2&currStreakLabel=8A63D2" width="80%" alt="GitHub Contribution Streak"/>
-</p>
----
-
-## 🎓 EDUCATION & TRAINING
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SDJ_International_College-BCA-8A63D2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/VNSGU-Graduated_with_Distinction-8A63D2?style=for-the-badge"/>
-</p>
-
-**Bachelor of Computer Applications (2023–2026)**
-
-SDJ International College, Vesu  
+<p align="justify">
+SDJ International College, Vesu<br/>
 Veer Narmad South Gujarat University (VNSGU)
+</p>
 
-**Professional Training**
+<p align="center">
+<img src="https://img.shields.io/badge/Graduation-With_Distinction-8A63D2?style=flat-square"/>
+</p>
 
-RED & WHITE Multimedia Education  
-Data Science and Artificial Intelligence / Machine Learning
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">📚 Professional Training</h3>
+
+<p align="justify">
+<strong>RED & WHITE Multimedia Education</strong>
+</p>
+
+<p align="justify">
+Data Science and Artificial Intelligence / Machine Learning.
+</p>
+
+<p align="justify">
+Currently developing practical knowledge through technical training and hands-on projects.
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌱 CURRENTLY LEARNING
+<h2 align="center">🌱 CURRENTLY LEARNING</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-Learning-8A63D2?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data_Analytics-Learning-8A63D2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-Exploring-8A63D2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Machine_Learning-Exploring-8A63D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Python-Learning-8A63D2?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data_Analytics-Learning-8A63D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-Exploring-8A63D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-Exploring-8A63D2?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🤝 CONNECT WITH ME
+<h2 align="center">🤝 CONNECT WITH ME</h2>
 
 <p align="center">
-  <a href="https://github.com/vaidika-ghoghari">
-    <img src="https://img.shields.io/badge/GitHub-8A63D2?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vaidika-ghoghari-2196a534a/">
-    <img src="https://img.shields.io/badge/LinkedIn-8A63D2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:ghogharivaidika@gmail.com">
-    <img src="https://img.shields.io/badge/Email-8A63D2?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<a href="https://github.com/vaidika-ghoghari">
+<img src="https://img.shields.io/badge/GitHub-8A63D2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/vaidika-ghoghari-2196a534a/">
+<img src="https://img.shields.io/badge/LinkedIn-8A63D2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:ghogharivaidika@gmail.com">
+<img src="https://img.shields.io/badge/Email-8A63D2?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>
 
 ---
@@ -198,5 +254,5 @@ Data Science and Artificial Intelligence / Machine Learning
 <h3 align="center">✨ LEARN • BUILD • EXPLORE • GROW ✨</h3>
 
 <p align="center">
-  <i>Building my skills one project at a time.</i>
+<i>Building my skills one project at a time.</i>
 </p>
