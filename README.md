@@ -3,7 +3,7 @@
 ### Python Developer | Data Analytics Enthusiast | Exploring AI & Machine Learning
 
 <p align="center">
-  <img src="assets/vaidika-banner.png" width="100%" alt="Vaidika Ghoghari - Developer Banner"/>
+  <img src="assets/profile-banner.png" width="100%" alt="Vaidika Ghoghari Profile Banner">
 </p>
 
 <p align="center">
