@@ -33,7 +33,7 @@ I enjoy developing practical applications, exploring new technologies, and impro
 
 | **💻 Programming Languages** | **🌐 Web Development** |
 |:---|:---|
-| Python · Java · SQL | HTML · CSS · JavaScript · Bootstrap · PHP |
+| Python · SQL | HTML · CSS · JavaScript · Bootstrap · PHP |
 
 | **🗄️ Database Management** | **📊 Data Science & Analysis** |
 |:---|:---|
